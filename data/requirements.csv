@@ -1,0 +1,607 @@
+expectations,department,focus_group,source,final_category,sentiment
+"Allow date, user to propagate",BAA,BAA ALJs,worksheet,Scheduling & Resource Management,positive
+Easier navigation,BAA,BAA ALJs,worksheet,User Experience & Performance,positive
+Streamlined data input,BAA,BAA ALJs,worksheet,System Integration,positive
+Up front learning curve should be easier,BAA,BAA ALJs,worksheet,Training & Documentation,positive
+Centralized dropdown like AIMS: Owner to properties to cases to violations,BAA,BAA ALJs,worksheet,Case Management,negative
+Case -> violations number (drop down but searchable by violation number),BAA,BAA ALJs,worksheet,Case Management,negative
+Autogenerate common decisions with and edit feature,BAA,BAA ALJs,worksheet,Workflow & Business Processes,positive
+"Overview page: violation issued, violation status, date resolve",BAA,BAA ALJs,worksheet,Case Management,negative
+Property sold but sometimes don't open violations disappear. Gets confusing with new names and new citations same violations,BAA,BAA ALJs,worksheet,Case Management,negative
+Payments tab should include a tracker like AIMS showing the changes and why (comment) and by which user,BAA,BAA ALJs,worksheet,System Integration,positive
+Tracking with USPS tracking number -? A way too automatically do this,BAA,BAA ALJs,worksheet,System Integration,negative
+Instead of having to download emails and manually uploading them -> drag and drop for attachments,BAA,BAA ALJs,worksheet,Records & Document Management,negative
+Built-in recording system – automatic,BAA,BAA ALJs,worksheet,Records & Document Management,neutral
+Application for codes to input information immediately.,BAA,BAA ALJs,worksheet,System Integration,negative
+An adjudication specific module,BAA,BAA ALJs,worksheet,Case Management,positive
+Better designation of fines / fees and which violation it is associated with,BAA,BAA ALJs,worksheet,Case Management,positive
+Better layout and more intuitive UI,BAA,BAA ALJs,worksheet,User Experience & Performance,positive
+(to keep) Drag and drop of some documents,BAA,BAA ALJs,worksheet,Records & Document Management,negative
+(to keep) Color coding of actions / departments,BAA,BAA ALJs,worksheet,Communication & Collaboration,positive
+Case notes together like in alta via.,BAA,BAA Operations,worksheet,Case Management,negative
+(to keep) Very detailed on information,BAA,BAA Operations,worksheet,Data Management & Visibility,positive
+Easier to find information like reservice / notes,BAA,BAA Operations,worksheet,Training & Documentation,negative
+We dont need 30 different green shades but i do like different color for different department,BAA,BAA Operations,worksheet,Communication & Collaboration,positive
+Be able to type in different action types instead of just “case notes”,BAA,BAA Operations,worksheet,Case Management,positive
+Wrap text instead of sliding the bar all the way over,BAA,BAA Operations,worksheet,User Experience & Performance,negative
+A recently viewed ability would be amazing,BAA,BAA Operations,worksheet,Data Management & Visibility,positive
+If we could search by address that would be so much more efficient,BAA,BAA Operations,worksheet,Records & Document Management,positive
+(to keep) The color coordination of codes being one color and BAA another,BAA,BAA Operations,worksheet,Communication & Collaboration,negative
+To check if rental registry have been applied for and obtained (people lie about this all the time),BAA,BAA Operations,worksheet,Records & Document Management,negative
+Improve add tab,BAA,BAA Operations,worksheet,User Experience & Performance,positive
+(to keep) inspections,BAA,BAA Operations,worksheet,Case Management,positive
+Filter open to show all cases with fines,BAA,BAA Operations,worksheet,Case Management,negative
+When clicking BAA ticketing from pending to approve either combine both or just one action,BAA,BAA Operations,worksheet,Workflow & Business Processes,negative
+BAA case notes with action like first round ticket button,BAA,BAA Operations,worksheet,Case Management,negative
+Select all fees at once when applying,BAA,BAA Operations,worksheet,Workflow & Business Processes,positive
+More filter options for addresses with multiple cases,BAA,BAA Operations,worksheet,Records & Document Management,negative
+Less action button when going to add notes,BAA,BAA Operations,worksheet,Training & Documentation,negative
+Clear out some of the ones that aren't used,BAA,BAA Operations,worksheet,Data Management & Visibility,positive
+“RMI letter receival”,BAA,BAA Operations,worksheet,Records & Document Management,negative
+Add RMI letter mailed,BAA,BAA Operations,worksheet,Records & Document Management,negative
+(to keep) Want to keep the drag and drop option,BAA,BAA Operations,worksheet,Records & Document Management,positive
+Just want it cleaned up and organized more,BAA,BAA Operations,worksheet,Records & Document Management,positive
+Automate tickets,BAA,BAA Supervisors,worksheet,Workflow & Business Processes,positive
+Link all tickets/complaints for a property of house owner,BAA,BAA Supervisors,worksheet,Case Management,neutral
+Limit to the ones used,BAA,BAA Supervisors,worksheet,Reporting & Decision Support,negative
+(to keep) Search criteria,BAA,BAA Supervisors,worksheet,Records & Document Management,negative
+(to keep) Actions with space for notes,BAA,BAA Supervisors,worksheet,Training & Documentation,neutral
+(to keep) Payment tab relatively easy to use,BAA,BAA Supervisors,worksheet,Workflow & Business Processes,positive
+(to keep) Tax id search is reliable,BAA,BAA Supervisors,worksheet,Records & Document Management,positive
+Linked cases is biggest,BAA,BAA Supervisors,worksheet,Case Management,positive
+Case note button on top with actions and inspections so wouldn't have to scroll,BAA,BAA Supervisors,worksheet,Case Management,negative
+BAA inspections different color from codes,BAA,BAA Supervisors,worksheet,Case Management,negative
+revamp actions,BAA,BAA Supervisors,worksheet,Workflow & Business Processes,positive
+Putting notes in uniform manner,BAA,BAA Supervisors,worksheet,Communication & Collaboration,positive
+(to keep) Don't use it enough,BAA,BAA Supervisors,worksheet,User Experience & Performance,negative
+BAA update timely,CPC,CPC,worksheet,Workflow & Business Processes,positive
+User updates,CPC,CPC,worksheet,Communication & Collaboration,positive
+(to keep) Photos!,CPC,CPC,worksheet,Records & Document Management,positive
+"At a glance status of properties – RR renewal date, same for CofU, CofC, VPR.",CPC,CPC,worksheet,Reporting & Decision Support,negative
+Maybe a tab just for BAA violation ticket and not mixed in with the warning and everything else,CPC,CPC,worksheet,Case Management,negative
+(to keep) The complaint look up tool is the best,CPC,CPC,worksheet,Case Management,positive
+The information IPS has is good but just a tab for violation ticket separate for all the warning and image would make things easier,CPC,CPC,worksheet,Case Management,negative
+Can the IPS software automatically add the late fees to all existing code violations to avoid incorrect information being recorded or provided to the customer.,CPC,CPC,worksheet,Case Management,negative
+Can the violation and BAA ticket be different and not so identical for easy processing purpose and not to confuse everyone involved.,CPC,CPC,worksheet,Case Management,negative
+I could help update when I see some that could be closed,CPC,CPC,worksheet,Training & Documentation,negative
+Maybe its my computer,CPC,CPC,worksheet,User Experience & Performance,negative
+Add one more search function,CPC,CPC,worksheet,Records & Document Management,negative
+(to keep) Search by address / owner / ticket number,CPC,CPC,worksheet,Records & Document Management,negative
+(to keep) Address always matches eTax. If there's a typo or abbreviation – IPS will match eTax,CPC,CPC,worksheet,System Integration,negative
+"After searching by owner name or address, if the list of violations could show the amount owed. It would save more time opening each violations.",CPC,CPC,worksheet,Case Management,negative
+(to keep) Works well,CPC,CPC,worksheet,Data Management & Visibility,positive
+Businesses on system should also list owner's / responsible party name,CPC,CPC,worksheet,Records & Document Management,positive
+System could automatically duplicate email address + phone for every account on system once completed for one account manually,CPC,CPC,worksheet,Communication & Collaboration,negative
+Recode items which have current money owed to a “Red dot“ instead of purple or green so it stands out and would eliminate need to double click each entry.,CPC,CPC,worksheet,User Experience & Performance,positive
+(to keep) Searching under complaints brings up useful + useless information regarding penalty fees currently owed when you input address,CPC,CPC,worksheet,Case Management,negative
+AS400 – water,CPC,CPC,worksheet,Records & Document Management,negative
+Need to duplicate password entry,CPC,CPC,worksheet,Data Management & Visibility,negative
+One database that stores and allows /facilitates application progress,CPO,Permits,worksheet,Records & Document Management,positive
+Improve documentation capabilities,CPO,Permits,worksheet,Training & Documentation,positive
+(to keep) Printing review team comments,CPO,Permits,worksheet,Communication & Collaboration,positive
+(to keep) Contractor database (insurance),CPO,Permits,worksheet,Records & Document Management,neutral
+(to keep) “Address book”,CPO,Permits,worksheet,Records & Document Management,negative
+(to keep) Printing capabilities,CPO,Permits,worksheet,System Integration,positive
+(to keep) Alerts (eg. eta),CPO,Permits,worksheet,Communication & Collaboration,negative
+(to keep) customizing user capability,CPO,Permits,worksheet,Training & Documentation,positive
+(to keep) Comment editing,CPO,Permits,worksheet,Communication & Collaboration,negative
+(to keep) Recording users,CPO,Permits,worksheet,Records & Document Management,positive
+(to keep) I like OnBase layout,CPO,Permits,worksheet,System Integration,positive
+Ideally it would be aide to someone integrate with camino.,CPO,Permits,worksheet,System Integration,positive
+I think from codes perspective the information is scattered,CPO,Permits,worksheet,Data Management & Visibility,negative
+"Eg. Ideally, If IPS could integrate with Camino if a violation were in the system it could trigger an alert in camino on app>",CPO,Permits,worksheet,System Integration,negative
+(to keep) I like that IPS can print out reviewer's comments on one concise report,CPO,Permits,worksheet,Reporting & Decision Support,positive
+(to keep) Using it as a system of record for code enforcement,CPO,Permits,worksheet,Case Management,negative
+autofill from linked outlook and IPS modules,DOCE,Admin Aide,worksheet,System Integration,negative
+Same format throughout,DOCE,Admin Aide,worksheet,Data Management & Visibility,negative
+"Search in address book would populate all associated properties complaints, violations",DOCE,Admin Aide,worksheet,Case Management,negative
+More detailed preview,DOCE,Admin Aide,worksheet,Records & Document Management,positive
+(to keep) Lots of options in the drop downs,DOCE,Admin Aide,worksheet,System Integration,positive
+(to keep) Automatically adding – in phone numbers,DOCE,Admin Aide,worksheet,Records & Document Management,negative
+Faster processing speed or more data for the software to run smoothly so it doesn't crash often,DOCE,Admin Aide,worksheet,User Experience & Performance,negative
+Making it so we can seek the names alphabetically or programming it to do so,DOCE,Admin Aide,worksheet,Records & Document Management,negative
+Adding Rent Hold / Rent Release as option for all cases since some case types doesn't list them,DOCE,Admin Aide,worksheet,Case Management,negative
+(to keep) The actions for IPS are really solid and cover most things that we need to enter,DOCE,Admin Aide,worksheet,System Integration,positive
+"If there was more organization in the periodic inspection table, there are too many unused options and the list is random",DOCE,Admin Aide,worksheet,Case Management,negative
+Make sure we have the most current information,DOCE,Building Inspectors,worksheet,Communication & Collaboration,positive
+Make sure we have the most current address,DOCE,Building Inspectors,worksheet,Records & Document Management,positive
+Better communication,DOCE,Building Inspectors,worksheet,Communication & Collaboration,positive
+(to keep) Updated tablets and software that actually works,DOCE,Building Inspectors,worksheet,User Experience & Performance,positive
+Sprinkler system reports & elevator reports – access to them at least,DOCE,Building Inspectors,worksheet,Records & Document Management,positive
+Tablets that are faster,DOCE,Building Inspectors,worksheet,User Experience & Performance,positive
+Communication within departments,DOCE,Building Inspectors,worksheet,Communication & Collaboration,positive
+(to keep) simplicity,DOCE,Building Inspectors,worksheet,Data Management & Visibility,positive
+Apps on iPhone,DOCE,Building Inspectors,worksheet,User Experience & Performance,positive
+Single system,DOCE,Building Inspectors,worksheet,System Integration,positive
+Single system,DOCE,Building Inspectors,worksheet,System Integration,positive
+(to keep) Documents can be saved in the system,DOCE,Building Inspectors,worksheet,Records & Document Management,negative
+The same as AS400.,DOCE,Building Inspectors,worksheet,Records & Document Management,negative
+If it could hold everything I need.,DOCE,Building Inspectors,worksheet,Records & Document Management,positive
+(to keep) Reminder dates,DOCE,Building Inspectors,worksheet,Scheduling & Resource Management,positive
+Have a note that says pass instead calling permits,DOCE,Building Inspectors,worksheet,Workflow & Business Processes,negative
+Have that in IPS,DOCE,Building Inspectors,worksheet,System Integration,negative
+(to keep) I think all of it is very good,DOCE,Building Inspectors,worksheet,Data Management & Visibility,positive
+Just elevator certificate,DOCE,Building Inspectors,worksheet,Records & Document Management,neutral
+One system for everything,DOCE,CPO-Coordinators,worksheet,System Integration,positive
+Get rid of Camino!,DOCE,CPO-Coordinators,worksheet,System Integration,positive
+(to keep) I like IPS and would continue using – it's easy,DOCE,CPO-Coordinators,worksheet,System Integration,positive
+(to keep) Record keeping and finding is simple and effiiceint,DOCE,CPO-Coordinators,worksheet,Records & Document Management,positive
+(to keep) Scheduling inspections is easy,DOCE,CPO-Coordinators,worksheet,Scheduling & Resource Management,negative
+"(to keep) Can print reviewer's comments easily, can print standard notices easily, saves all printed documents automatically",DOCE,CPO-Coordinators,worksheet,Communication & Collaboration,positive
+"Customized certificates, simpler case management, more efficient expiration/renewal notification so report isn't needed, automatic renewal letters sent to a queue?",DOCE,CPO-Coordinators,worksheet,Records & Document Management,negative
+Migrate list (tracking) out of IPS (this can be an excel file),DOCE,CPO-Coordinators,worksheet,Records & Document Management,negative
+Online system to schedule inspections (already used elsewhere),DOCE,CPO-Coordinators,worksheet,Scheduling & Resource Management,negative
+Some owners have numerous accounts in IPS,DOCE,CPO-Coordinators,worksheet,System Integration,negative
+(to keep) Working with different departments and giving “tickle” dates,DOCE,CPO-Coordinators,worksheet,Scheduling & Resource Management,positive
+I have no idea; I am not sure why IPS has lapses so I am not sure how to improve/fix,DOCE,Housing Inspectors,worksheet,Training & Documentation,positive
+(to keep) I think IPS is a good system that is user friendly,DOCE,Housing Inspectors,worksheet,User Experience & Performance,positive
+Make it so it's to a scroll to choose and action,DOCE,Housing Inspectors,worksheet,User Experience & Performance,positive
+Make an action that saves clicks,DOCE,Housing Inspectors,worksheet,User Experience & Performance,positive
+Make a case label for drive by/calls/waiting for owner,DOCE,Housing Inspectors,worksheet,Case Management,negative
+Case could tell you when you open it if it is in high risk area,DOCE,Housing Inspectors,worksheet,Case Management,positive
+(to keep) Chronological notes/actions in case,DOCE,Housing Inspectors,worksheet,Case Management,positive
+"If it could get water /lead information, it would save a lot of time. Only a couple of people have access to AS400, so it is annoying",DOCE,Housing Inspectors,worksheet,Records & Document Management,negative
+Batch violation numbers when saved,DOCE,Housing Inspectors,worksheet,Case Management,negative
+Ability to add custom shortcuts,DOCE,Housing Inspectors,worksheet,Reporting & Decision Support,positive
+Create a global address book,DOCE,Housing Inspectors,worksheet,Records & Document Management,positive
+Eliminate unneeded actions i.e. (BAA Ticket Rounds),DOCE,Housing Inspectors,worksheet,Workflow & Business Processes,neutral
+(to keep) Separation of cases per property,DOCE,Housing Inspectors,worksheet,Case Management,positive
+Stats,DOCE,Housing Inspectors,worksheet,Reporting & Decision Support,positive
+Cases without inspection date,DOCE,Housing Inspectors,worksheet,Case Management,positive
+Cases set to “needs review”,DOCE,Housing Inspectors,worksheet,Case Management,negative
+(IT or IPS focus),DOCE,Housing Inspectors,worksheet,System Integration,positive
+(to keep) It's pretty good for me,DOCE,Housing Inspectors,worksheet,User Experience & Performance,positive
+(to keep) Information update across cases,DOCE,Housing Inspectors,worksheet,Case Management,positive
+(to keep) Laptop use would be great in field,DOCE,Housing Inspectors,worksheet,User Experience & Performance,positive
+Bring back laptops so we can update cases in field,DOCE,Housing Inspectors,worksheet,Case Management,negative
+Issues connecting to IPS remotely,DOCE,Housing Inspectors,worksheet,System Integration,negative
+"I can complete my function by only opening one case at a time, but it slows me down",DOCE,Office Managers,worksheet,Case Management,negative
+"(to keep) The ability to click within a case, directs to Image Mate button is very helpful",DOCE,Office Managers,worksheet,Case Management,positive
+"The way ownership and previous ownership in relation in relation to “agents” “business contact”, etc. With a case (not parcel) is often messed up:",DOCE,Office Managers,worksheet,Records & Document Management,negative
+"Because if sometimes doesn't take an update,",DOCE,Office Managers,worksheet,User Experience & Performance,negative
+Can't tell who is connected to who,DOCE,Office Managers,worksheet,System Integration,negative
+Remove tab because it has nothing to do with us,DOCE,Office Managers,worksheet,Case Management,negative
+Make it still “checkable” but have address remain updated,DOCE,Office Managers,worksheet,Records & Document Management,negative
+(to keep) Print queue – organization of notices,DOCE,Office Managers,worksheet,Workflow & Business Processes,negative
+(to keep) Parcel information – showing information,DOCE,Office Managers,worksheet,Records & Document Management,negative
+(to keep) Complaint search – search by violation numbers?,DOCE,Office Managers,worksheet,Case Management,negative
+Ensure this information can be automatically put into new cases so it is not forgotten,DOCE,Office Managers,worksheet,Case Management,positive
+"Making sure “department”, “status” or either status in IPS are not holding up BAA referrals.",DOCE,Office Managers,worksheet,Case Management,negative
+(to keep) Search by complaint number,DOCE,Office Managers,worksheet,Case Management,negative
+(to keep) Address book & searching by property owner,DOCE,Office Managers,worksheet,Records & Document Management,negative
+Water & Tax records for periodic inspections,DOCE,Office Managers,worksheet,Records & Document Management,negative
+Consolidate to functioning system,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,System Integration,positive
+(to keep) Ability to keep track of kick out inspections,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,Case Management,positive
+In field timely acces: to information and modification of cases,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,Case Management,positive
+Have camino and outlook talk to each other,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,System Integration,positive
+Use IPS when permit is pulled,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,System Integration,negative
+(to keep) When you issue certificate of completion it emails the contractor/homeowner,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,Records & Document Management,negative
+(to keep) Can upload pictures easily using the app,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,Records & Document Management,positive
+Get rid of it,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,User Experience & Performance,negative
+Get rid of it,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,User Experience & Performance,negative
+Get rid of it,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,User Experience & Performance,negative
+(to keep) layout,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,Training & Documentation,positive
+Add a tickle date option to the system,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,Scheduling & Resource Management,neutral
+"(to keep) Again, being able to have future tickle dates",DOCE,Permit/Commercial/Electrical Inspectors,worksheet,Scheduling & Resource Management,positive
+IPS works better than Camino,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,System Integration,positive
+Hiring qualified people and train them,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,Training & Documentation,positive
+(to keep) Don't use it,DOCE,Permit/Commercial/Electrical Inspectors,worksheet,User Experience & Performance,negative
+Consolidate /merge data and information,DOCE,Supervisors,worksheet,Data Management & Visibility,positive
+?,DOCE,Supervisors,worksheet,User Experience & Performance,negative
+"Migration to one place (microfrch, scans, shared drives, etc.)",DOCE,Supervisors,worksheet,Records & Document Management,negative
+Artificial Intelligence,DOCE,Supervisors,worksheet,Reporting & Decision Support,negative
+"Connection to enterprise-wide GIS at the county level, since we are parcel based (legal basis for Code Enforcement Activity)",DOCE,Supervisors,worksheet,Case Management,negative
+Better reporting,DOCE,Supervisors,worksheet,Reporting & Decision Support,positive
+?,DOCE,Supervisors,worksheet,User Experience & Performance,negative
+"(to keep) Case notes, photo upload",DOCE,Supervisors,worksheet,Records & Document Management,negative
+"(to keep) Inspection dates, tickle dates",DOCE,Supervisors,worksheet,Case Management,negative
+Not sure.,DOCE,Supervisors,worksheet,System Integration,negative
+?,DOCE,Supervisors,worksheet,User Experience & Performance,negative
+"Improve UI for parcel history, have data from Camino (permits) and other databases inputted into central database.",DOCE,Supervisors,worksheet,Records & Document Management,positive
+"Some addresses on the property are not the same in assessment records, so contractors get frsutrated",DOCE,Supervisors,worksheet,Data Management & Visibility,negative
+(to keep) Drop Box Function,DOCE,Supervisors,worksheet,Records & Document Management,negative
+(to keep) Votes section,DOCE,Supervisors,worksheet,Reporting & Decision Support,positive
+Central software for all Code,DOCE,Supervisors,worksheet,System Integration,positive
+(to keep) Ease of use,DOCE,Supervisors,worksheet,User Experience & Performance,positive
+Data migration to one system for historical records.,DOCE,Zoning,worksheet,Data Management & Visibility,negative
+Digitization of all records timely,DOCE,Zoning,worksheet,Records & Document Management,positive
+Enterprise wide GIS system,DOCE,Zoning,worksheet,Records & Document Management,negative
+(to keep) Some old zoning projects are there.,DOCE,Zoning,worksheet,Records & Document Management,positive
+(to keep) SOCPA put old variance and conditional uses in IPS,DOCE,Zoning,worksheet,System Integration,negative
+See notes from my code enforcement worksheet - [PERSON],DOCE,Zoning,worksheet,Case Management,negative
+More regular updates to speadsheet,DOCE,Zoning,worksheet,Workflow & Business Processes,neutral
+"The items not on IPS or OnBase, if not in basement file, can't be found",DOCE,Zoning,worksheet,System Integration,negative
+(to keep) Parcel history database is in chronological order,DOCE,Zoning,worksheet,Records & Document Management,positive
+"(to keep) Straightforward, easy to learn",DOCE,Zoning,worksheet,Training & Documentation,positive
+More files uploaded / transferred to IPS,DOCE,Zoning,worksheet,Records & Document Management,negative
+(to keep) Direct file opening,DOCE,Zoning,worksheet,Records & Document Management,negative
+Change workflow,DOCE,Zoning,worksheet,Workflow & Business Processes,positive
+Dedicated person,DOCE,Zoning,worksheet,Scheduling & Resource Management,positive
+(to keep) Searching for inactive parcel,DOCE,Zoning,worksheet,Records & Document Management,negative
+(to keep) filters,DOCE,Zoning,worksheet,Records & Document Management,negative
+Onboarding training (competative),DOCE,Zoning,worksheet,Training & Documentation,positive
+Making the code more accessible or encouraging email communications rather than calling,DOCE,Zoning,worksheet,Communication & Collaboration,negative
+"(to keep) The ability to filter by type, permit, project, complaint, etc.",DOCE,Zoning,worksheet,Case Management,positive
+"(to keep) It's very terse, a lot of information is provided or most applications",DOCE,Zoning,worksheet,Data Management & Visibility,positive
+"I wish all previous things that are in OnBase were in IPS. So, I didn't have to switch between those often",DOCE,Zoning,worksheet,System Integration,positive
+(to keep) Comment summary sheet,DOCE,Zoning,worksheet,Communication & Collaboration,neutral
+"(to keep) Date management: change, modify, date",DOCE,Zoning,worksheet,Scheduling & Resource Management,neutral
+(to keep) List of application history,DOCE,Zoning,worksheet,Records & Document Management,positive
+(to keep) Status overview dashboard,DOCE,Zoning,worksheet,Reporting & Decision Support,positive
+(to keep) Comment summary sheet,DOCE,Zoning,worksheet,Communication & Collaboration,neutral
+(to keep) Data management: change & modify,DOCE,Zoning,worksheet,Data Management & Visibility,positive
+(to keep) List of application history: date,DOCE,Zoning,worksheet,Records & Document Management,positive
+(to keep) Status overview dashboard,DOCE,Zoning,worksheet,Reporting & Decision Support,positive
+(to keep) The tickle date function seems to be valuable,FPB,Fire,worksheet,Scheduling & Resource Management,positive
+(to keep) Finding the history of a property or business takes several steps,FPB,Fire,worksheet,Records & Document Management,positive
+IPS on mobile devices. Real time inspection reports and documentation. Integrate IPS violations into other Fire Department functions,FPB,Fire,worksheet,Case Management,neutral
+Import information like exact CO and capacity available without digging,FPB,Fire,worksheet,Records & Document Management,negative
+Have a more profound way of finding information,FPB,Fire,worksheet,Records & Document Management,positive
+Make it one way to document different people do thing differently and put in different places,FPB,Fire,worksheet,Records & Document Management,positive
+Fix this! Make sure they are active in IPS,FPB,Fire,worksheet,System Integration,negative
+The format makes it hard to read everything at once,Law,Law,worksheet,User Experience & Performance,negative
+(to keep) I like the images tab so I can look at the notices directly,Law,Law,worksheet,Records & Document Management,neutral
+Integrate water records into recordkeeping tools,Law,Law,worksheet,Records & Document Management,positive
+Require confirmation that documents were uploaded and work was done,Law,Law,worksheet,Records & Document Management,negative
+Make overview reports available for properties,Law,Law,worksheet,Reporting & Decision Support,positive
+(to keep) Intuitive interface,Law,Law,worksheet,System Integration,positive
+(to keep) Easy to find individual complaints,Law,Law,worksheet,Case Management,neutral
+Compatibility with office,Law,Law,worksheet,Records & Document Management,positive
+More disciplinary entry of notes and documents,Law,Law,worksheet,Records & Document Management,negative
+(to keep) When fully utilized by codes it is a resource for information,Law,Law,worksheet,Training & Documentation,positive
+Ability for IPS information to be transferred to MS word,Law,Law,worksheet,Records & Document Management,positive
+CRM,NBD ,Business Development,worksheet,Scheduling & Resource Management,negative
+(to keep) The different search feature options,NBD ,Business Development,worksheet,Records & Document Management,positive
+(to keep) The ability to store attachments,NBD ,Business Development,worksheet,Records & Document Management,positive
+Integrating IPS and Camino/eTax,NBD ,Business Development,worksheet,System Integration,positive
+Require valid and updated contact information from constituents,NBD ,Business Development,worksheet,Communication & Collaboration,positive
+Display information more efficiently,NBD ,Business Development,worksheet,Data Management & Visibility,positive
+Generate charts & summaries,NBD ,Business Development,worksheet,Reporting & Decision Support,positive
+Try to make a standard tracking / filing system for all award programs,NBD ,Business Development,worksheet,Records & Document Management,negative
+(to keep) I did like that it has an entire property history in one place,NBD ,Business Development,worksheet,Records & Document Management,positive
+I wish it could compile a list of all outstanding code enforcement violations and create a required corrective action list.,NBD ,Business Development,worksheet,Case Management,positive
+Get a CRM system akin to salesforce,NBD ,Business Development,worksheet,Records & Document Management,negative
+(to keep) Ability to look up a property's history easily,NBD ,Business Development,worksheet,Records & Document Management,positive
+(to keep) Document repository,NBD ,Business Development,worksheet,Records & Document Management,positive
+(to keep) Staff assigned to case,NBD ,Business Development,worksheet,Case Management,positive
+(to keep) Camino to check permits / status,NBD ,Business Development,worksheet,System Integration,positive
+Integrate it into a citywide CRM system akin to salesforce,NBD ,Business Development,worksheet,System Integration,positive
+Create standardized document storage format,NBD ,Business Development,worksheet,Records & Document Management,positive
+More transparency,NBD ,Business Development,worksheet,Data Management & Visibility,positive
+UI/UX upgrades,NBD ,Business Development,worksheet,User Experience & Performance,positive
+Create more access to video tutorials on how to navigate IPS,NBD ,Business Development,worksheet,Training & Documentation,positive
+(to keep) I like the amount of information that IPS includes,NBD ,Business Development,worksheet,System Integration,positive
+(to keep) Centralized platform to cover multiple departments,NBD ,Business Development,worksheet,System Integration,positive
+"Process mapping & SOPS, system training & support",NBD,Data Team,worksheet,Training & Documentation,positive
+(to keep) RPS to IPS assessment sync daily: always have current ownership information,NBD,Data Team,worksheet,Data Management & Visibility,negative
+(to keep) Panel based,NBD,Data Team,worksheet,System Integration,positive
+(to keep) Periodic module: ability to batch generate renewal letters when property comes due,NBD,Data Team,worksheet,Records & Document Management,positive
+(to keep) Backend access to our own data,NBD,Data Team,worksheet,Data Management & Visibility,negative
+(to keep) Based roles / permisions,NBD,Data Team,worksheet,Scheduling & Resource Management,positive
+(to keep) Workflow configuration abilities (they are limited not easy to set up),NBD,Data Team,worksheet,Workflow & Business Processes,positive
+(to keep) New record type configuration abilities / “maintenance” menu,NBD,Data Team,worksheet,Records & Document Management,negative
+(to keep) “one stop shop” for property records (pre-camino),NBD,Data Team,worksheet,Records & Document Management,negative
+"(to keep) Zoning, Codes, Permits, Fire",NBD,Data Team,worksheet,Case Management,positive
+Imporved case management tools for users: ability to finding upcoming unclosed so routes can be planned more ethuinituly,NBD,Data Team,worksheet,Case Management,positive
+"High level front-end reporting capabilities for leadership – compliance, on building block log cases, time to resolve, cases infor updates in x makes, etc",NBD,Data Team,worksheet,Reporting & Decision Support,positive
+Direct scheduling for applicants! Ontwok integration,NBD,Data Team,worksheet,Scheduling & Resource Management,negative
+"Usability or monthly quick links to other systems – AS400, Camino",NBD,Data Team,worksheet,System Integration,positive
+Have cleaner sorting and filtering features within a parcel,NBD,Data Team,worksheet,Records & Document Management,negative
+Add insert / update / delete functionality,NBD,Data Team,worksheet,Records & Document Management,negative
+Have them be a component of main parcel?,NBD,Data Team,worksheet,Records & Document Management,negative
+(to keep) Ability to pull data with SQL,NBD,Data Team,worksheet,Case Management,positive
+Easier way to modify violations.,NBD,Data Team,worksheet,Case Management,negative
+For sorting and categorizing,NBD,Data Team,worksheet,Records & Document Management,neutral
+Updating IPS through SQL,NBD,Data Team,worksheet,System Integration,positive
+Easier complaint search on parcel view,NBD,Data Team,worksheet,Records & Document Management,negative
+Violations summary & units affected,NBD,Data Team,worksheet,Case Management,negative
+"Being able to post to the database (eg, to flag a batch of parcels as vacant once a week)",NBD,Data Team,worksheet,Records & Document Management,positive
+"More robust automation or scripting possibilities, so that more updates or QA/QC can be automated",NBD,Data Team,worksheet,Workflow & Business Processes,positive
+"Allow for if this then that bridges between programs, integrations with a CRM or GIS software, etc",NBD,Data Team,worksheet,System Integration,positive
+"I'm not sure the best improvement here, but tracking residential units and which complaint goes to which unit is so frustrating",NBD,Data Team,worksheet,Case Management,negative
+The ability to configure validation for different data fields,NBD,Data Team,worksheet,Data Management & Visibility,positive
+"(to keep) Customizability for actions, attributes, etc. (eg, “Rental Registry Required”)",NBD,Data Team,worksheet,Records & Document Management,negative
+(to keep) Approval groups so that case management & review happens in the same system,NBD,Data Team,worksheet,Case Management,negative
+I want better documentation for the database. We don't have any robust EO diagrams!,NBD,Data Team,worksheet,Training & Documentation,positive
+"Please, let's have modern scripting options (eg, Python not Visual Basic; posting to the database)",NBD,Data Team,worksheet,System Integration,negative
+"If the new software could integrate with Esri, a contact management software (like Salesforce), or other tools, we could accomplish so much more",NBD,Data Team,worksheet,System Integration,negative
+(to keep) Easy to search parcels,NBD ,Grants,worksheet,Records & Document Management,positive
+Case type in IPS for grants,NBD ,Grants,worksheet,Case Management,negative
+(to keep) Codes staff notes,NBD ,Grants,worksheet,Training & Documentation,positive
+(to keep) organization,NBD ,Grants,worksheet,Data Management & Visibility,positive
+Notifications,NBD ,Grants,worksheet,Communication & Collaboration,positive
+Mass citation of properties,NBD ,Grants,worksheet,Case Management,positive
+Might be a bug,NBD,NBD Internal,worksheet,User Experience & Performance,negative
+A drop down for ERP referrals to indicate where the referral came,NBD,NBD Internal,worksheet,Case Management,negative
+Build system with drop down selection of where the referred came from to start documenting which agency placed them.,NBD,NBD Internal,worksheet,Records & Document Management,negative
+Something tangible that can get auto emailed to ambassadors,NBD,NBD Internal,worksheet,Communication & Collaboration,positive
+(to keep) Allow all users to leave notes “codes staff notes”,NBD,NBD Internal,worksheet,Training & Documentation,positive
+Geographic viewing of addresses nearby.,NBD,NBD Internal,worksheet,Records & Document Management,positive
+Data sharing / backend access with county,NBD,NBD Internal,worksheet,Records & Document Management,negative
+(to keep) Interdepartmental access,NBD,NBD Internal,worksheet,Communication & Collaboration,positive
+Ways to mass enter data not through Hamer,NBD,NBD Internal,worksheet,System Integration,negative
+"eTax, IPS, AS400, Camino, etc. Too many to consolidate. Should be easier to access information from standard site",NBD,NBD Internal,worksheet,System Integration,negative
+"Old permit information hasn't been transferred. They've stopped storing insurances, surveys need better record storage",NBD,NBD Internal,worksheet,Records & Document Management,positive
+Something NBD/Law /Finance can all use,NBD,NBD Internal,worksheet,Records & Document Management,negative
+"(to keep) Easy interface, can see whole story at once",NBD,NBD Internal,worksheet,System Integration,positive
+(to keep) Tickle dates / reminders,NBD,NBD Internal,worksheet,Scheduling & Resource Management,positive
+(to keep) Ability to add / remove entry option at will,NBD,NBD Internal,worksheet,System Integration,positive
+(to keep) Ability to pull data from multiple cases at once,NBD,NBD Internal,worksheet,Case Management,positive
+Have an easy way to sort / build itinerary routing for the day,DOCE,Housing Inspectors,process map,Workflow & Business Processes,negative
+If the property is grants funded for repair – extension: may not send to BAA,DOCE,Housing Inspectors,process map,Case Management,negative
+Paint house during winter – extension if once,DOCE,Housing Inspectors,process map,System Integration,neutral
+"Inspector should update results in Camino, not only in IPS",DOCE,CPO Co-ordinator,process map,System Integration,positive
+"In theory, shouldn't come to [PERSON] until ready for issuance",DOCE,CPO Co-ordinator,process map,Communication & Collaboration,negative
+"Codes passed Fire doesn't, codes or [PERSON] does the case management",DOCE,CPO Co-ordinator,process map,Case Management,negative
+Have codes cite for improper CofU approval,DOCE,CPO Co-ordinator,process map,Workflow & Business Processes,negative
+Fire Inspectors capacity – need more inspector members,DOCE,CPO Co-ordinator,process map,Scheduling & Resource Management,positive
+License application intake & review in same application used for Code Enforcement,DOCE,CPO Co-ordinator,process map,Case Management,negative
+"have Codes cite for improper land use, making Codes to follow up.",DOCE,CPO Co-ordinator,process map,Case Management,negative
+"How to workflow should be? Put application in IPS -> once all approvals are done -> assign inspectors to it, send inspection letter-> Coordinator shouldn't have to look at it unless it is ready for issuance.",DOCE,CPO Co-ordinator,process map,Case Management,positive
+Tickle dates to keep track & manage applications in Camino,DOCE,CPO Co-ordinator,process map,System Integration,positive
+"Prior [PERSON] , certificate could go to property manager but not anymore, it goes to property owner which is better",,Supervisor,process map,Records & Document Management,positive
+Cite renewal date – create complaint case for inspection.,,Supervisor,process map,Case Management,negative
+Water record helps to determine property owner – validate which of multiple addresses does owner actually lives at.,,Supervisor,process map,Records & Document Management,positive
+"Inspectors don't follow up for PI. [PERSON] puts tickle date, but Inspectors might not follow up.",,Supervisor,process map,Case Management,negative
+"2012-2023 no formal approval documentation, only circumstantial like zoning comments on permits.",DOCE,Zoning,process map,Training & Documentation,negative
+"Sync/combine TL with CofU, so the renewal was easier for CPO coordinator. They can be separate applications, but they should be renewed on same schedule.",,CPO Co-ordinator,process map,Scheduling & Resource Management,positive
+"A process to test the detectors if they expire, we rely on electrician to do the testing, we can't push them to inspecting all the inventory.",,Supervisor,process map,System Integration,negative
+"Changes to form to supply more information to DOCE, besides just number of detectors (may impact compliance)",,Supervisor,process map,Records & Document Management,negative
+Recording revocation & closures in system of record.,,Supervisor,process map,Records & Document Management,negative
+Interdepartmental tool for communication and shared documents.,,Supervisor,process map,Communication & Collaboration,positive
+Betterr to have tickets in different places besides email for inspectors,DOCE,Office Managers,,Communication & Collaboration,negative
+Plan B only issued if apply for permits,DOCE,Office Managers,process map,Scheduling & Resource Management,negative
+process for creating monitoring cases if non ppen with VPR case getting opened,DOCE,Office Managers,process map,Case Management,negative
+camino requires insurance: VPR ordinance doesn't state that,DOCE,Office Managers,process map,System Integration,negative
+renewal notices not proactive; leverage IPS periodic notices / camino renewal features,DOCE,Office Managers,process map,System Integration,negative
+codes provides list of inspection days/times & list of no consent properties,,Supervisor,process map,Case Management,negative
+codes generates intent to inspection letters with Law review of owner and unit number,,Supervisor,process map,Case Management,negative
+"As far as current use of IPS – don't know what we don't know. Before today, didn't know Rental Registry was in there. Didn't have a comprehensive training. Haven't gone down rabbit hole of looking at fines. Knowing what houses have stop work orders is helpful – that would be helpful",Assessment,Assessment,meeting_notes,Training & Documentation,positive
+He would be curious to know of all the stop work orders how many go an obtain a permit?,Assessment,Assessment,meeting_notes,Workflow & Business Processes,positive
+Would be interested to know of everyone that has a stop work order,Assessment,Assessment,meeting_notes,Case Management,positive
+Would be easier if IPS has building permits – forced to learn new system – [PERSON] completely depends on Joe for look ups in Camino – if we could go to one system and see everything that would be helpful,Assessment,Assessment,meeting_notes,System Integration,positive
+IPS intuitive from their perspective,Assessment,Assessment,meeting_notes,User Experience & Performance,positive
+Admin Aides and interns to do tracking to confirm service – ability to enter tracking number on each ticket and timer to set for 30 days – check tracking at USPS website and change status to yes serve and attach confirmation – ability to automate,BAA,BAA ALJs,meeting_notes,Workflow & Business Processes,positive
+AIMS – way to send decisions via email to registered owner,BAA,BAA ALJs,meeting_notes,System Integration,neutral
+Email directly from application would be nice,BAA,BAA ALJs,meeting_notes,Communication & Collaboration,positive
+"Manually record everything – ability for application record, download and save the hearings",BAA,BAA ALJs,meeting_notes,Case Management,positive
+"Way to have secure app with SSO for Codes to use on phones – if they need to upload photos or notes, they can do it on demand",BAA,BAA ALJs,meeting_notes,Records & Document Management,positive
+So they don't need to come back to the office at end of the day and do that,BAA,BAA ALJs,meeting_notes,Communication & Collaboration,positive
+Internal purposes – automatic tracking for USPS,BAA,BAA ALJs,meeting_notes,Records & Document Management,positive
+"May need real human being to double check that, but getting receipts",BAA,BAA ALJs,meeting_notes,Records & Document Management,positive
+Web of ownership not always as easy to unravel – but would be nice to extent possible we could see what ownership is,BAA,BAA ALJs,meeting_notes,Records & Document Management,positive
+Retain – color code is a good thing,BAA,BAA ALJs,meeting_notes,User Experience & Performance,positive
+By department and action,BAA,BAA ALJs,meeting_notes,Communication & Collaboration,positive
+Inspection vs violations vs actions,BAA,BAA ALJs,meeting_notes,Case Management,neutral
+IPS tells you which user to make a change – automatically records users,BAA,BAA ALJs,meeting_notes,System Integration,positive
+Need inspection to mean actual investigation,BAA,BAA ALJs,meeting_notes,Case Management,positive
+educe use of windows – would be helpful.,BAA,BAA ALJs,meeting_notes,User Experience & Performance,positive
+Likes MS Teams – makes it easier for hearings,BAA,BAA Operations,meeting_notes,Case Management,positive
+Attorneys and inspectors respond quickly,BAA,BAA Operations,meeting_notes,Case Management,positive
+Would be helpful for notifications within IPS,BAA,BAA Operations,meeting_notes,Communication & Collaboration,positive
+Workflow – notify inspector of hearing date,BAA,BAA Operations,meeting_notes,Case Management,positive
+Helpful to be able to see inspector availability in Outlook – not all of them maintain it,BAA,BAA Operations,meeting_notes,Scheduling & Resource Management,positive
+"Constituent access – maybe not full access, but can see legal evidence they should have access to– public facing portal",BAA,BAA Operations,meeting_notes,Records & Document Management,positive
+Ability to submit documents,BAA,BAA Operations,meeting_notes,Records & Document Management,positive
+Ability to search by owner – they may call with address but not case number,BAA,BAA Operations,meeting_notes,Records & Document Management,positive
+Public facing portal – explains that they should contact DOCE for the violations and the BAA for the fine – that they're too separate things – they don't know who to talk to,BAA,BAA Operations,meeting_notes,Case Management,positive
+Ability to batch add fees – have to add one-by-one,BAA,BAA Operations,meeting_notes,Workflow & Business Processes,positive
+[PERSON] Hearing/court system capabilities – ability for all parts of ticketing/adjudication process,BAA,BAA Supervisors,meeting_notes,Case Management,positive
+[PERSON] Ability to link cases. Simple things like UI – if BAA inspections were a different color than Codes,BAA,BAA Supervisors,meeting_notes,Case Management,positive
+If mechanism where Codes inspector would be required to do something within the software maybe they wouldn't need to come every time,BAA,BAA Supervisors,meeting_notes,Case Management,positive
+Codes has started emailing [PERSON] if there's a case they want – deny the referral – if there was something in system so Codes can remove the referral that would be ideal,BAA,BAA Supervisors,meeting_notes,Case Management,positive
+Would like to be able to add certain actions:,BAA,BAA Supervisors,meeting_notes,Reporting & Decision Support,positive
+Outstanding balance would be nice to be able to see at the top/property summary – filtering abilities,BAA,BAA Supervisors,meeting_notes,Reporting & Decision Support,positive
+If multiple rounds and still unpaid would be easier they were grouped,BAA,BAA Supervisors,meeting_notes,Scheduling & Resource Management,positive
+Uses different platforms for addressing,BAA,BAA Supervisors,meeting_notes,System Integration,positive
+Beacon Image Mate – shows when property sold,BAA,BAA Supervisors,meeting_notes,Records & Document Management,neutral
+Looking up of outstanding violations – if you have an account for a property – outstanding balance of every violation at the property level – make it obvious what is outstanding and help reduce,CPC,CPC,meeting_notes,Case Management,positive
+IPS system – in AIMS – property owner has outstanding balance – can look under license plate – can see 10 ticket and total balance of each ticket (at a glance over view + ability to print account summary for property – which would list each individual ticket with the corresponding balance) – then click into each and see individual status of each ticket,CPC,CPC,meeting_notes,System Integration,positive
+Can also merge multiple license plates together – can merge contacts together,CPC,CPC,meeting_notes,System Integration,neutral
+At-a-glance/account summary – would be nice to have a cover sheet (still ability to drill down),CPC,CPC,meeting_notes,Reporting & Decision Support,positive
+Fees outstanding- reliable number (total $$),CPC,CPC,meeting_notes,Case Management,positive
+Prefers for look ups to happen in system of record for eTax – accurate in eTax,CPC,CPC,meeting_notes,Records & Document Management,positive
+AIMS report for ISOs,CPC,CPC,meeting_notes,System Integration,positive
+Future system – would be helpful to have invoice generation capability,CPC,CPC,meeting_notes,System Integration,positive
+Not enough visual urgency in Camino – IPS better at that as long as tickle date set for yourself,DOCE,CPO-Coordinators,meeting_notes,System Integration,positive
+"If you're in city ROW, tie to house",DOCE,CPO-Coordinators,meeting_notes,Records & Document Management,positive
+New weekly task for staff to clean out of 'unsubmitted' tasks,DOCE,CPO-Coordinators,meeting_notes,Workflow & Business Processes,neutral
+"Would like to see more stats – cases without inspection dates, or cases set to Need Review",DOCE,Housing Inspectors,meeting_notes,Case Management,neutral
+X amount of open cases,DOCE,Housing Inspectors,meeting_notes,Case Management,positive
+Sometimes waiting Generally IPS pretty is good,DOCE,Housing Inspectors,meeting_notes,User Experience & Performance,positive
+Some things should be auto-populated,DOCE,Housing Inspectors,meeting_notes,Data Management & Visibility,positive
+Did materials for Camino,DOCE,Housing Inspectors,meeting_notes,System Integration,positive
+Auditing capabilities Public facing view/access Ability to directly schedule inspections,IT,IT,meeting_notes,Scheduling & Resource Management,positive
+[PERSON] Single sign on – control access through your own identity system – most important from IT perspective,IT,IT,meeting_notes,System Integration,neutral
+Payments for RR/CC applications occur in Camino – would intake move to future CE platform?,IT,IT,meeting_notes,System Integration,positive
+Nice to have ability report / summaries.,NBD ,Business Development,meeting_notes,Reporting & Decision Support,positive
+"Option to generate table of open violations vs closed violations, and just go ahead and find, that would help us, can help us with outreach.",NBD ,Business Development,meeting_notes,Case Management,positive
+"Ability to integrate with other systems, function that allows to update in real time, so we dont have to manually duplicate things.",NBD ,Business Development,meeting_notes,System Integration,positive
+Each of us had case types for grant -> prefill all the information. Being able to mass cite properties for code enforcement.,NBD ,Grants,meeting_notes,Case Management,positive
+System for DSS resettlement referrals – would be helpful to have documented which agency placed them within the system – would be great to be all in one place to track more regularly,NBD,NBD Internal,meeting_notes,Case Management,positive
+Viewing eTax amounts would be helpful – would need to be daily,NBD,NBD Internal,meeting_notes,System Integration,positive
+"Tax trust, county compromise agreements – legal stuff we have no insight into would be helpful to see",NBD,NBD Internal,meeting_notes,Records & Document Management,positive
+Also at will of Law for them to enter in eTax in the first place – more of an FP process,NBD,NBD Internal,meeting_notes,System Integration,neutral
+Ideally a unified location for that,NBD,NBD Internal,meeting_notes,System Integration,positive
+[PERSON] View street/houses nearby,NBD,NBD Internal,meeting_notes,Records & Document Management,positive
+"Ability see # of vacants, # tax delinquent properties in different quadrants - could be helpful planning tool",NBD,NBD Internal,meeting_notes,Records & Document Management,positive
+Expanding to include spatial element – move toward more of proactive model,NBD,NBD Internal,meeting_notes,Records & Document Management,positive
+[PERSON] will share ERP process map,NBD,NBD Internal,meeting_notes,Training & Documentation,positive
+Suinana – Cityline process mapping could be shared,NBD,NBD Internal,meeting_notes,System Integration,positive
+Abitility of better address look up. eg. Don't have address then look up street then narrow down to the right property.,NBD,NBD Internal,meeting_notes,Records & Document Management,positive
+We need to know ownership and ownership history.,NBD,NBD Internal,meeting_notes,Records & Document Management,positive
+"We should have full inventory of images of every property and do that as a census, it will be really valuable info. IPS would be good place to park that. City should have something like street image.",NBD,NBD Internal,meeting_notes,Records & Document Management,positive
+"Repository of history of properties would be great data source, when did something happen, what happen could be told by the pictures.",NBD,NBD Internal,meeting_notes,Records & Document Management,positive
+Minimize windows – would be helpful.,NBD,NBD Internal,meeting_notes,User Experience & Performance,positive
+Ideally cloud based system with ability to host multiples users simultaneously,OCHD,OCHD,meeting_notes,System Integration,positive
+"Ideally would be great if system listed commonly used reports with ability to put in parameters of query, prompt for 3-4 things. Dashboard would be helpful",OCHD,OCHD,meeting_notes,Reporting & Decision Support,positive
+"Possible to build in links to other information about the property? Hyperlink to other parts of the record e.g. sometimes see property is in Land Bank phase; water billing info; or highlight that a PO has designated a family member as responsible; special characteristics of property e.g. historic property, or in a flood plain with ability to search by attributes as well as view those attributes on a property – use case example: if targeting grants on SHPO properties",OCHD,OCHD,meeting_notes,Records & Document Management,positive
+"GIS mapping? Deb: Mapping is tricky have to protect identity of people associated with property, violation mapping would be different story",OCHD,OCHD,meeting_notes,Records & Document Management,positive
+"Would be wonderful for county to be able to view AS400 water billing records, read-only",OCHD,OCHD,meeting_notes,Records & Document Management,positive
+Post session discussion with [PERSON],DOCE,Zoning,meeting_notes,Communication & Collaboration,positive
+Not opposed to considering a system that involves Permits if that's what's needed,DOCE,Zoning,meeting_notes,System Integration,positive
+Permit inspectors do make up a smaller portion of overall inspector staff,DOCE,Zoning,meeting_notes,Case Management,positive
+People component is important for lead enforcement,DOCE,Zoning,meeting_notes,Case Management,positive
+"Building, Fire, Electrical – schedule each individually",DOCE,Admin Aide,meeting_notes,Scheduling & Resource Management,positive
+Assessment change of address form – share,DOCE,Admin Aide,meeting_notes,Records & Document Management,positive
+Anything you like about IPS,DOCE,Admin Aide,meeting_notes,System Integration,positive
+"Appreciates that within parcel, can click on button that brings directly to Image Mate with the owner address",DOCE,Admin Aide,meeting_notes,Records & Document Management,positive
+Dark mode for IPS? +2 Incredibly bright,DOCE,Admin Aide,meeting_notes,System Integration,positive
+New next to Save and look the same,DOCE,Admin Aide,meeting_notes,Records & Document Management,positive
+"Notepads, a lot of Excel documents",DOCE,Admin Aide,meeting_notes,Records & Document Management,positive
+Mondays are the busiest – 9 or 3pm,DOCE,Admin Aide,meeting_notes,Scheduling & Resource Management,positive
+Everything else runs pretty smoothly – mainly processing speed,DOCE,Admin Aide,meeting_notes,User Experience & Performance,positive
+[PERSON] Likes that everything is in Camino – database for that,DOCE,Admin Aide,meeting_notes,System Integration,positive
+Technology Features you like/that work well,DOCE,Admin Aide,meeting_notes,User Experience & Performance,positive
+Likes periodics window for Rental Registry,DOCE,Admin Aide,meeting_notes,Records & Document Management,positive
+"Documents on one side, inspection on the other side, add notes to it specifically",DOCE,Admin Aide,meeting_notes,Case Management,positive
+"PI module layout – likes it better than the complaint module – designed well – when you click on date, doesn't calendar – very useful",DOCE,Admin Aide,meeting_notes,Case Management,positive
+Make it easier to find,DOCE,Admin Aide,meeting_notes,Records & Document Management,positive
+Main place where parcel is,DOCE,Admin Aide,meeting_notes,Records & Document Management,positive
+He likes IPS for what he uses it for,Assessment,Assessment,meeting_notes,System Integration,positive
+"Easily viewable, attainable, exportable",Assessment,Assessment,meeting_notes,Records & Document Management,positive
+Functionality depends on people putting stuff in and it going in accurately – for most part that does happen,BAA,BAA ALJs,meeting_notes,User Experience & Performance,positive
+If tickets dismissed because no good service – appears there's a first round of tickets – make it more readily clear,BAA,BAA ALJs,meeting_notes,Case Management,positive
+Fees are very general -,BAA,BAA ALJs,meeting_notes,Workflow & Business Processes,positive
+"Ability to track changes, how it got to that point so easier to fix issues rather than figuring out what happened",BAA,BAA ALJs,meeting_notes,Reporting & Decision Support,positive
+AIMS – certain things that work well,BAA,BAA ALJs,meeting_notes,System Integration,positive
+Suggested language – sustain deciison with language,BAA,BAA ALJs,meeting_notes,Communication & Collaboration,positive
+Something with common language – start with a template and adjust as needed,BAA,BAA ALJs,meeting_notes,Training & Documentation,positive
+"Chris: Familiar with process, second nature after 3 years",BAA,BAA Operations,meeting_notes,Workflow & Business Processes,positive
+Ability to organize by action type or department or,BAA,BAA Operations,meeting_notes,Records & Document Management,positive
+Very detailed within info to put int,BAA,BAA Operations,meeting_notes,Reporting & Decision Support,positive
+Could access and see because it's public,BAA,BAA Operations,meeting_notes,Data Management & Visibility,positive
+Ability to search by address so they don't have to find the TaxID,BAA,BAA Operations,meeting_notes,Records & Document Management,positive
+Tools County Clerk for deeds,BAA,BAA Operations,meeting_notes,Records & Document Management,positive
+"Likes notes tab – nice that it's separate from action log and summary of everything – can see what round of ticketing they're on, round of ticket",BAA,BAA Operations,meeting_notes,Reporting & Decision Support,positive
+"Likes how detailed the info we can input is – just the way more organized could be more visual – make it easier to find key information, latest note",BAA,BAA Operations,meeting_notes,Reporting & Decision Support,positive
+Likes when they search that you can see what's open and what's closed,BAA,BAA Operations,meeting_notes,Records & Document Management,positive
+Ideally would be able to view by property and/or property owner,BAA,BAA Supervisors,meeting_notes,Records & Document Management,positive
+"In perfect world, Codes doing on there",BAA,BAA Supervisors,meeting_notes,System Integration,positive
+"Codes is doing service, mailing",BAA,BAA Supervisors,meeting_notes,Communication & Collaboration,positive
+Ticket has QR code and it takes them into a portal that shows them all of their pictures,BAA,BAA Supervisors,meeting_notes,Records & Document Management,positive
+On that date/time - pop up and record and automatically be in the case,BAA,BAA Supervisors,meeting_notes,Case Management,positive
+Notice of appearance for attorney,BAA,BAA Supervisors,meeting_notes,Case Management,positive
+"Service component – in a perfect world, BAA has nothing to do with service – ideally system helps Codes so they're the one doing the service (has to be certified mail and personal)",BAA,BAA Supervisors,meeting_notes,Training & Documentation,positive
+Technology Likes Search capabilities is helpful – name or address,BAA,BAA Supervisors,meeting_notes,Records & Document Management,positive
+Tax ID search is reliable,BAA,BAA Supervisors,meeting_notes,Records & Document Management,positive
+MS Excel for tracking – appeals (used to track for every hearing),BAA,BAA Supervisors,meeting_notes,Case Management,positive
+Weekly calendar sent to Council and others – make in Excel and send PDF,BAA,BAA Supervisors,meeting_notes,Scheduling & Resource Management,positive
+"In perfect world, hearing calendar would link to city webpage as well as copies of the decision",BAA,BAA Supervisors,meeting_notes,Case Management,positive
+Referred to Law in May 2024,DOCE,Building Inspectors,meeting_notes,Case Management,positive
+Will put reports to fire marshal and they will review and approve,DOCE,Building Inspectors,meeting_notes,Workflow & Business Processes,positive
+Can read notes from owners,DOCE,Building Inspectors,meeting_notes,Records & Document Management,positive
+Also where applications come in for CofCs,DOCE,Building Inspectors,meeting_notes,Training & Documentation,positive
+IPS – likes Tickle dates – reminder dates are helpful,DOCE,Building Inspectors,meeting_notes,Scheduling & Resource Management,positive
+Now hopping back and forth,DOCE,Building Inspectors,meeting_notes,Communication & Collaboration,positive
+Likes that all documents and images are saved in there – even communication with owner,DOCE,Building Inspectors,meeting_notes,Records & Document Management,positive
+Photos also helpful for inspectors – compare/contrast,DOCE,Building Inspectors,meeting_notes,Records & Document Management,positive
+County lead in there too – can see it – but makes more cases,DOCE,Building Inspectors,meeting_notes,Case Management,positive
+Used to be trained on it day one,DOCE,Building Inspectors,meeting_notes,Training & Documentation,positive
+Tablet that connects – idea is great,DOCE,Building Inspectors,meeting_notes,User Experience & Performance,positive
+Viki: Call BAA to see what balance truly is,CPC,CPC,meeting_notes,Workflow & Business Processes,positive
+"Technology – Likes Many ways to search – address, owner name",CPC,CPC,meeting_notes,Records & Document Management,positive
+Likes ability to see pictures – helpful for verifying violations,CPC,CPC,meeting_notes,Case Management,positive
+Ideally could all be within the system,CPO,CPO-Coordinators,meeting_notes,System Integration,positive
+Technology Likes: Ownership tabs in IPS – sometimes when updating owner – sometimes 10 different,CPO,CPO-Coordinators,meeting_notes,System Integration,positive
+Issues/Frustrations Can group permits using case number in IPS – nice features,FPB,Fire,meeting_notes,Case Management,positive
+Technology Likes Can assign Plan Reviewer – shows assignments – can write an update and follow back up on it,FPB,Fire,meeting_notes,Case Management,positive
+Automatically add an assignment would be nice,FPB,Fire,meeting_notes,Case Management,positive
+Chief: Home inspection software – guides you through the inspection process and all available on the phone,FPB,Fire,meeting_notes,Case Management,positive
+Capabilities they wish IPS had,FPB,Fire,meeting_notes,System Integration,positive
+"[PERSON] is a fire inspector, lots of experience, she would prefer to go through her for this part",FPB,Fire,meeting_notes,Training & Documentation,positive
+Parkside – brings up many cases,DOCE,Housing Inspectors,meeting_notes,Case Management,positive
+NRSA – alert for cases,DOCE,Housing Inspectors,meeting_notes,Case Management,positive
+Lead map is helpful,DOCE,Housing Inspectors,meeting_notes,System Integration,positive
+Dan will p [PERSON] just checks for RR inspector case – Dan switches case to [PERSON] when complete and he finds,DOCE,Housing Inspectors,meeting_notes,Case Management,positive
+Escalation is pretty fast with Edmunds – can always reach out directly to Reid,IT,IT,meeting_notes,Case Management,positive
+Sometimes Codes will send folks home,IT,IT,meeting_notes,Case Management,positive
+Technology System Performance Being used every day. Performance is what it is – users have to wait to upload,IT,IT,meeting_notes,Records & Document Management,positive
+Data Migration Going to be a big effort,IT,IT,meeting_notes,Data Management & Visibility,positive
+Could look at migration,IT,IT,meeting_notes,System Integration,positive
+See what kind of effort it's going to be,IT,IT,meeting_notes,User Experience & Performance,positive
+"Ideally, we have those historical records transformed into new system schema",IT,IT,meeting_notes,Data Management & Visibility,positive
+Improvement: Water records not in IPS,Law,Law,meeting_notes,Records & Document Management,positive
+"C: noticed that, process improvement: calendar integration tickle date .",NBD,Data Team,meeting_notes,System Integration,positive
+"R: better case management tool for tailored to individual users, day wise for inspector eg i am gonna do this type of cases today. High level reporting capabilities for leadership, outstanding backlog, time to resolve, prompts to move things forward. Direct sched for applicant for RR, inspection doesnt get sched build that into application process. Some small things should stop. Accountability on owner to do it. C: l",NBD,Data Team,meeting_notes,Reporting & Decision Support,positive
+Organizing documentation – would love one stop shop.,NBD,Grants,meeting_notes,Training & Documentation,positive
+Interdepartmental access – being able to see what other people are inputting is helpful,NBD,NBD Internal,meeting_notes,Communication & Collaboration,positive
+"Positives: Interface is intuitive, likes overview of property on page, ability for tickle dates and reminders (e.g. reminder to follow up on CA FP referrals) - helpful for code compliance and history – seeing deadlines and comply by dates",NBD,NBD Internal,meeting_notes,Case Management,positive
+Pulling data from multiple cases is nice as well,NBD,NBD Internal,meeting_notes,Case Management,positive
+Technology – Likes All users can leave notes in Codes staff notes - helpful,NBD,NBD Internal,meeting_notes,Training & Documentation,positive
+Likes: We were in control.,NBD,NBD Internal,meeting_notes,Communication & Collaboration,positive
+Direct access via. Leadership.,NBD,NBD Internal,meeting_notes,Communication & Collaboration,positive
+Other platforms to explore:,OCHD,OCHD,meeting_notes,User Experience & Performance,positive
+Chautauqua uses planning platform and build modules from there,OCHD,OCHD,meeting_notes,System Integration,positive
+Would love a universal database within county - one master property-based universe,OCHD,OCHD,meeting_notes,Records & Document Management,positive
+"Company Cam: for capturing images for inspections, follow up, images underway. Generates links they can use for sharing images with DOCE",OCHD,OCHD,meeting_notes,Case Management,positive
+"Images are immediately available after taken in field, can create a project or tag, view in real-time what inspectors are seeing, ability to share + more capabilities than they've even tapped into",OCHD,OCHD,meeting_notes,User Experience & Performance,positive
+"Redcap: for dedicated projects but not for inspections. Use it for Healthy Neighborhood visits, tracking registration for training, and testing",OCHD,OCHD,meeting_notes,Training & Documentation,positive
+"Teletask: Communication platform, allows to bulk text. Use it for testing appointments and reminders. Talking about incorporating to NYSRR for reminders for appointments. Ability to attach records for signing. WIC uses it extensively",OCHD,OCHD,meeting_notes,Scheduling & Resource Management,positive
+"Docusign: Embed into work so docs can be signed electronically - ability to use in CompanyCam now, send work scopes out for owner bid selection",OCHD,OCHD,meeting_notes,Records & Document Management,positive
+Informative to help guide their work when looking to see what's involved on backend,OCHD,OCHD,meeting_notes,Training & Documentation,positive
+Look Before You Rent has been one of the best improvements made to make info available,OCHD,OCHD,meeting_notes,Records & Document Management,positive
+"Helpful to make a directed request for rental inspection for instance (workflow that triggers notification to city's LHCO). County often finding they are the first inspection at that property. Or property is a rental but not flagged as such. [PERSON] does initial entry in IPS after Notice and Demand is sent, opportunity to communicate directly with Codes team.",OCHD,OCHD,meeting_notes,Communication & Collaboration,positive
+Appreciate that everything is connected to the parcel,OCHD,OCHD,meeting_notes,Records & Document Management,positive
+Improvement: Ensure PM or agent generated in new cases*,DOCE,Office Managers,meeting_notes,Case Management,positive
+Would be nice to see previous addresses,DOCE,Office Managers,meeting_notes,Records & Document Management,positive
+Technology Likes Search by complaint number,DOCE,Office Managers,meeting_notes,Case Management,positive
+"Print queue – likes the organization of it, splits up all notices – tells notices of number of that need to be printed",DOCE,Office Managers,meeting_notes,Workflow & Business Processes,positive
+Especially if so many cases,DOCE,Office Managers,meeting_notes,Case Management,positive
+Adds copy into Camino,DOCE,Office Managers,meeting_notes,System Integration,positive
+Work directly with Fire department – they work in a different,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Communication & Collaboration,positive
+Do their 90% of their own scheduling,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Scheduling & Resource Management,positive
+"Check footers, framing, electrical",DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Case Management,positive
+Get power turned on,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Case Management,positive
+Email crucial to what they do and phone calls,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Communication & Collaboration,positive
+For documenting stages of constructions,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Records & Document Management,positive
+In-field access to everything,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Records & Document Management,positive
+Projects can go on for,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Scheduling & Resource Management,positive
+System to keep you appraised of that stuff – as good as your input is,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Reporting & Decision Support,positive
+Front and rear Addressing – ability to see building/mailing addresses in addition to parcel address,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Records & Document Management,positive
+As far as permits go – they all,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,System Integration,positive
+Bonus of Camino – supervisors can write,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,System Integration,positive
+"IPS – likes the format of it – when things are overdue, they turn red and don't go away",DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,System Integration,positive
+Likes the uploading of things and being able to see,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Records & Document Management,positive
+Shows up in schedule twice,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Scheduling & Resource Management,positive
+There is a tab in Camino to just look at roofs – that is nice,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,System Integration,positive
+Ideally communication between all three would be great,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Communication & Collaboration,positive
+When you issue certificate – instantly notifies them which is a nice feature,DOCE,Permit/Commercial/Electrical Inspectors,meeting_notes,Records & Document Management,positive
+Properties with multiple units and multiple buildings,CPO,Permits,meeting_notes,Records & Document Management,positive
+Suggested improvement Technology Likes Makes it clear what the final plans were,CPO,Permits,meeting_notes,Reporting & Decision Support,positive
+Address book – contractor database is helpful,CPO,Permits,meeting_notes,Records & Document Management,positive
+In Camino can clearly see who did what step and who to call,CPO,Permits,meeting_notes,System Integration,positive
+In a perfect world,CPO,Permits,meeting_notes,Data Management & Visibility,positive
+Inspectors in two worlds now,CPO,Permits,meeting_notes,Case Management,positive
+Report capabilities for searching by dates – press button to print report of everything issued – [PERSON] is able to do that for sidewalk cafes in IPS right now – there is a report function,CPO,Permits,meeting_notes,Records & Document Management,positive
+Report capabilities would be important for future system,CPO,Permits,meeting_notes,Reporting & Decision Support,positive
+Applicants access to certificates in Camino – not something that's available – they don't have to wait for it to be mailed out,CPO,Permits,meeting_notes,Records & Document Management,positive
+Common Council area – that would help with encroachment (major) for [PERSON],CPO,Permits,meeting_notes,Training & Documentation,positive
+Capabilities they wish IPS had,CPO,Permits,meeting_notes,System Integration,positive
+Such a large volume to review – hours to review – keeps happening,DOCE,Supervisors,meeting_notes,Case Management,positive
+Closing older cases – case clean up needed,DOCE,Supervisors,meeting_notes,Case Management,positive
+"Open cases from staff that don't work here anymore, open cases from fire department",DOCE,Supervisors,meeting_notes,Case Management,positive
+Front-loading information on citywebsite and camino did help,DOCE,Supervisors,meeting_notes,System Integration,positive
+As far as input - happy generally,DOCE,Supervisors,meeting_notes,User Experience & Performance,positive
+Researching in general – would be nice to do on the spot,DOCE,Supervisors,meeting_notes,Records & Document Management,positive
+Analyze properties or cases /owners,DOCE,Supervisors,meeting_notes,Records & Document Management,positive
+Look at historical or recent behavior,DOCE,Supervisors,meeting_notes,Reporting & Decision Support,positive
+Foundational – connection to enterprise GIS at county,DOCE,Supervisors,meeting_notes,Records & Document Management,positive
+Has to be at the beginning/foundational,DOCE,Supervisors,meeting_notes,Training & Documentation,positive
+"[PERSON] ease of use, simple to train on and use",DOCE,Supervisors,meeting_notes,Training & Documentation,positive
+People and process involved,DOCE,Supervisors,meeting_notes,Case Management,positive
+Can't rely on software to – still need people to do their jobs,DOCE,Supervisors,meeting_notes,Workflow & Business Processes,positive
+Add another system – more places for things,DOCE,Supervisors,meeting_notes,System Integration,positive
+"Ability to pay BAA tickets directly, even if it links to invoice cloud",DOCE,Supervisors,meeting_notes,System Integration,positive
+IPS “treasure map” to find,DOCE,Zoning,meeting_notes,Records & Document Management,positive
+Variables in addressing becomes different,DOCE,Zoning,meeting_notes,Communication & Collaboration,positive
+Ideal: Integration between IPS and OnBase,DOCE,Zoning,meeting_notes,System Integration,positive
+"Communication – Permits works closely – Camino or Teams/Email, get pinged in Camino – get a lot of Camino",DOCE,Zoning,meeting_notes,Communication & Collaboration,positive
+Would be very nice to,DOCE,Zoning,meeting_notes,Records & Document Management,positive
+New system for CE,DOCE,Zoning,meeting_notes,System Integration,positive
+Code inspectors – proactive with enforcement on zoning side,DOCE,Zoning,meeting_notes,Case Management,positive
+Technology Likes/dislikes IPS does well: summary sheets for zoning comments – manually copy/paste reviewer comments (helpful that form is in IPS and does generate),DOCE,Zoning,meeting_notes,Communication & Collaboration,positive
+Date management – status date,DOCE,Zoning,meeting_notes,Scheduling & Resource Management,positive
+Likes ability to filter in Camino,DOCE,Zoning,meeting_notes,System Integration,positive
+"Cleaned up version of things they care about – noting I'm, document things relevant to zoning",DOCE,Zoning,meeting_notes,Records & Document Management,positive
+Organizing by tax number is useful,DOCE,Zoning,meeting_notes,Records & Document Management,positive
